@@ -1,5 +1,5 @@
-# PA-01-cpp
-C++ Programming Assignment #1 
+# PA-cpp
+C++ Programming Assignment 
 
 In this github repository I'll publish C++ programming problems and how I solved them.
 <hr>
