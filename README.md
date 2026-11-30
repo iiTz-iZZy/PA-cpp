@@ -28,3 +28,16 @@ Write a program that takes a single positive integer n <= 30 as input, calculate
 |20|0.666667|
 
 <hr><br>
+
+03:<br>
+Write a program that first takes a positive integer N as input, followed by N integers from the keyboard. Find and output the minimum value among the non-negative integers entered. If no such value exists, output -1.
+
+|input: | output: |
+| :--- | :--- |
+|10<br>1 4 8 11 -4 2 9 13 3 20|1|
+|12<br>-2 -5 -6 -3 -10 -11 -7 -8 -9 -10 -9 -18|-1|
+|20<br>-7 -8 -9 -12 0 -7 19 2 19 20 7 -5 -61 7 18 27 -81 77 16 9|0|
+|8<br>-10 -7 1 7 2 4 8 8|1|
+
+<hr><br>
+
