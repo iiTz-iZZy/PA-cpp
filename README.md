@@ -16,7 +16,8 @@ Write a program that takes a single integer 2 <= n <= 30 as input, calculates th
 
 <hr>
 02:<br>
-Write a program that takes a single positive integer n <= 30 as input, calculates the sum of the following, and outputs it.<img width="433" height="96" alt="image" src="https://github.com/user-attachments/assets/6b40d645-04a0-40cc-80e6-64d437b02f01" />
+Write a program that takes a single positive integer n <= 30 as input, calculates the sum of the following, and the outputs is:
+  <img width="433" height="96" alt="image" src="https://github.com/user-attachments/assets/6b40d645-04a0-40cc-80e6-64d437b02f01" />
   
 |input: | output: |
 | :--- | :--- |
